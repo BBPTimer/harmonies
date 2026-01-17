@@ -1,12 +1,9 @@
 body {
-  align-items: center;
   background: linear-gradient(to right, #0b486b, #f56217);
   font-family: "Barriecito", system-ui;
   font-size: 30px;
-  height: 100vh;
 }
 
-body,
 .flex {
   display: flex;
   justify-content: center;

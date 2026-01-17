@@ -4,6 +4,12 @@ import "./App.css";
 import Scoresheet from "./components/Scoresheet";
 
 function App() {
+  const [board, setBoard] = useState();
+
+  const handleShuffle = () => {
+    setBoard(Math.random());
+  };
+
   const [winner, setWinner] = useState(localStorage.getItem("winner") || "");
 
   const updateWinner = (name) => {
@@ -13,6 +19,22 @@ function App() {
 
   return (
     <>
+      {/* Board picker */}
+      <div className="flex board">
+        <Icon sx={{ color: board < 0.5 ? "burlywood" : "lightgray" }}>
+          kayaking
+        </Icon>{" "}
+        <IconButton>
+          <Icon sx={{ color: "white" }} onClick={handleShuffle}>
+            shuffle
+          </Icon>
+        </IconButton>{" "}
+        <Icon sx={{ color: board >= 0.5 ? "deepskyblue" : "lightgray" }}>
+          beach_access
+        </Icon>
+      </div>
+
+      {/* Scoresheets */}
       <div className="flex">
         <Scoresheet
           name={"Heidi"}
@@ -21,6 +43,8 @@ function App() {
         />
         <Scoresheet name={"Greg"} winner={winner} updateWinner={updateWinner} />
       </div>
+
+      {/* Reload button */}
       <div className="flex">
         <IconButton>
           <Icon

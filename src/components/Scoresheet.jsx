@@ -18,7 +18,7 @@ const Scoresheet = ({ name, winner, updateWinner }) => {
 
   const populateEmptyArray = () => {
     let array = [];
-    for (let i = 0; i < 8; i++) {
+    for (let i = 0; i < 9; i++) {
       array.push("");
     }
     return array;
@@ -180,7 +180,14 @@ const Scoresheet = ({ name, winner, updateWinner }) => {
           </td>
         </tr>
         <tr>
-          <td></td>
+          <td>
+            <NumberField
+              value={cubePoints[8]}
+              callback={setCubePoints}
+              array={cubePoints}
+              index={8}
+            />
+          </td>
         </tr>
         <tr>
           <td style={{ textAlign: "right" }}>{tokensTotal + " +"}</td>

@@ -1,6 +1,6 @@
 body {
   background: linear-gradient(to right, #0b486b, #f56217);
-  font-family: "Barriecito", system-ui;
+  font-family: "Caacupe One", sans-serif;
   font-size: 30px;
 }
 
@@ -12,6 +12,16 @@ body {
 .board {
   align-items: center;
   padding-bottom: 5px;
+}
+
+.board span,
+.board p {
+  margin: 0px 10px;
+}
+
+.board p {
+  font-family: "Caacupe One", sans-serif;
+  font-size: 30px;
 }
 
 .material-icons {

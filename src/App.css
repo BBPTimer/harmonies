@@ -1,5 +1,9 @@
 body {
   background: linear-gradient(to right, #0b486b, #f56217);
+}
+
+body,
+.board p {
   font-family: "Caacupe One", sans-serif;
   font-size: 30px;
 }
@@ -19,9 +23,8 @@ body {
   margin: 0px 10px;
 }
 
-.board p {
-  font-family: "Caacupe One", sans-serif;
-  font-size: 30px;
+.cubes span {
+  font-size: 24px !important;
 }
 
 .material-icons {

@@ -58,9 +58,10 @@ const Scoresheet = ({ name, winner, updateWinner }) => {
               tabIndex={"1"}
             />
           </td>
-          <td>
+          <td className="cubes">
             <Icon sx={{ color: "lightgray" }}>square</Icon>
             <Icon sx={{ color: "orange" }}>square</Icon>
+            <Icon sx={{ color: "plum" }}>square</Icon>
           </td>
         </tr>
         <tr>
